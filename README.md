@@ -1,5 +1,4 @@
-# 🌐 Página Pessoal — Felipe Alves
-
+# 🌐 Página Pessoal
 Este projeto é uma **página pessoal** desenvolvida com **HTML**, **CSS** e um pouco de **JavaScript**, criada com o objetivo de apresentar um breve resumo sobre mim e reunir meus **principais projetos** em um só lugar.
 
 ---
