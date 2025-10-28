@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+  <link rel="shortcut icon" href="./pokecoin.png" type="image/x-icon">
+    <title>Personal Page</title>
+</head>
+
+<body>
+
+
+    <div class="container">
+
+        <nav>
+            <div>
+                <ul>
+                    <li>
+                        <a href="#sobre">
+                            Sobre mim
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#projetos">Projetos</a>
+                    </li>
+                    <li>
+                        <a href="#contato">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <header>
+            <h1>Perfil </h1>
+            <div class="center">
+                <img src="./download.jpg" alt="">
+            </div>
+            <h2> Estudante Tecnico de Informática</h2>
+        </header>
+
+        <main>
+            <section class="sobre secao" id="sobre">
+                <h3>Sobre mim</h3>
+                <p>Sou estudante técnico em Informática. Desde que comecei meus estudos na área, venho me dedicando a
+                    compreender como a tecnologia pode ser usada para resolver problemas do dia a dia e tornar processos
+                    mais eficientes.
+                    Sou uma pessoa curiosa, que gosta de aprender de forma constante e testar novas ideias. Nos meus
+                    momentos livres, costumo jogar, estudar linguagens de programação, assistir a conteúdos sobre
+                    tecnologia e também explorar pixel art.</p>
+            </section>
+
+            <section class="projetos secao" id="projetos">
+                <h3>Projetos</h3>
+
+                <div class="imagens">
+                    <a href="https://felipe-b-01010.github.io/Audio_Book/" target="_blank">
+                        <img src="./projeto1.png" alt="">
+                    </a>
+                    <a href="https://felipe-b-01010.github.io/Quiz-de-Html/" target="_blank">
+                    <img src="./projeto2.png" alt="">
+                    </a>
+                    <a href="https://felipe-b-01010.github.io/Curso-Tecnico-Deodoro-de-Mendonca-/" target="_blank">
+                    <img src="./projeto3.png" alt="">
+                    </a>
+                </div>
+            </section>
+
+
+
+        </main>
+
+        <div class="contato">
+            <h3>Contato</h3>
+        </div>
+        <footer id="contato" class="secao">
+
+            <a href="#">
+                <img src="./github.png" alt="">
+                <p>github</p>
+            </a>
+            <a href="#">
+                <img src="./linkedin.png" alt="">
+                <p>Linkdin</p>
+            </a>
+            <a href="#">
+                <img src="./youtube.png" alt="">
+                <p>youtube</p>
+            </a>
+
+
+
+        </footer>
+
+    </div>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', function (e) {
+                e.preventDefault(); // previne o pulo padrão
+                const targetId = this.getAttribute('href').substring(1);
+                const targetElement = document.getElementById(targetId);
+
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth' });
+
+                    // aplicar destaque
+                    targetElement.style.backgroundColor = 'rgba(218, 207, 115, 0.959)';
+                    targetElement.style.transform = 'scale(1.05)';
+                    targetElement.style.boxShadow = '0 8px 20px rgba(0,0,0,0.3)';
+
+                    // remover o destaque após 3 segundos
+                    setTimeout(() => {
+                        targetElement.style.backgroundColor = 'transparent';
+                        targetElement.style.transform = 'scale(1)';
+                        targetElement.style.boxShadow = 'none';
+                    }, 2000);
+                }
+            });
+        });
+
+    </script>
+
+</body>
+
+</html>
