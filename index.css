@@ -34,16 +34,20 @@ nav {
     display: flex;
     justify-content: center;
     margin-top: 20px;
+    padding: 0px 10px;
 }
 
 nav div {
-    width: 560px;
-    height: 40px;
+    width: 100%;
+    max-width: 560px;
+    padding: 12px;
     background-color: #64a56961;
     border-radius: 10px;
     display: flex;
     justify-content: center;
-    overflow: hidden;
+    overflow: visible;
+    align-items: center;
+    box-sizing: border-box;
 }
 
 
@@ -51,22 +55,23 @@ nav div {
 
 nav ul {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     list-style: none;
-    gap: 65px;
+    gap: 20px;
 
 
 }
 
 nav li {
     background-color: #5ec55e;
-    width: 122px;
+    min-width: 122px;
     border-radius: 25px;
     display: flex;
     justify-content: center;
-    display: block;
     transition: transform 0.3s ease;
+    box-sizing: border-box;
 
 }
 
@@ -76,7 +81,7 @@ nav li:hover {
 }
 
 nav a {
-    display: flex;
+    display: inline-flex;
     justify-content: center;
     gap: 10px;
     text-decoration: none;
@@ -86,6 +91,19 @@ nav a {
 
 nav a:hover {
     color: rgba(218, 207, 115, 0.959);
+
+}
+
+@media(max-width:420px){
+
+    nav ul{
+        flex-direction: column;
+        gap: 8px;
+    }
+    nav li{
+        width: 100%;
+        max-width: 320px;
+    }
 
 }
 
